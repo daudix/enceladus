@@ -29,9 +29,9 @@ modules:
         - lm_sensors
         - nouveau-firmware
         # Virtualization
-        - cockpit-machines
-        - libvirt-client
-        - libvirt-daemon-kvm
-        - virt-install
+        # - cockpit-machines
+        # - libvirt-client
+        # - libvirt-daemon-kvm
+        # - virt-install
   - type: signing
   - from-file: server-common.yml
