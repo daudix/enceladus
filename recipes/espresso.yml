@@ -28,7 +28,6 @@ modules:
         - libva-utils
         - lm_sensors
         - nouveau-firmware
-        - udiskie
         # Virtualization
         # - cockpit-machines
         # - libvirt-client
