@@ -26,13 +26,8 @@ modules:
         - broadcom-bt-firmware
         - ddcutil
         - fish
-        - sshfs
-        - sushi
     remove:
       packages:
-        - fedora-workstation-backgrounds
-        - firefox
-        - firefox-langpacks
         # ======================================================================
         # Remove GNOME Classic session
         # ======================================================================
@@ -70,12 +65,11 @@ modules:
         - org.gnome.Loupe
         - org.gnome.Maps
         - org.gnome.Music
+        - org.gnome.NautilusPreviewer
         - org.gnome.Papers
         - org.gnome.Showtime
         - org.gnome.SimpleScan
         - org.gnome.Snapshot
         - org.gnome.TextEditor
         - org.gnome.Weather
-      remove:
-        - org.gnome.NautilusPreviewer
   - type: signing
