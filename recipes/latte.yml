@@ -26,6 +26,7 @@ modules:
         - broadcom-bt-firmware
         - ddcutil
         - fish
+        - VirtualBox
     remove:
       packages:
         # ======================================================================
