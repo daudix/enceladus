@@ -26,8 +26,6 @@ modules:
         - broadcom-bt-firmware
         - ddcutil
         - fish
-        - VirtualBox
-        - akmod-VirtualBox
     remove:
       packages:
         # ======================================================================
