@@ -28,6 +28,7 @@ modules:
         - broadcom-bt-firmware
         - ddcutil
         - fish
+        - virt-manager
         # - https://download.virtualbox.org/virtualbox/7.2.24/VirtualBox-7.2-7.2.24_175303_fedora40-1.x86_64.rpm
     remove:
       packages:
