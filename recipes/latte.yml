@@ -18,14 +18,17 @@ modules:
       cleanup: true
       files:
         - https://raw.githubusercontent.com/rpmfusion/rpmfusion-nonfree-release/refs/heads/f45/rpmfusion-nonfree-tainted.repo
+        - https://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo
       keys:
         - https://raw.githubusercontent.com/rpmfusion/rpmfusion-nonfree-release/refs/heads/f45/RPM-GPG-KEY-rpmfusion-nonfree-fedora-2020
+        - https://www.virtualbox.org/download/oracle_vbox_2016.asc
       nonfree: rpmfusion
     install:
       packages:
         - broadcom-bt-firmware
         - ddcutil
         - fish
+        - VirtualBox
     remove:
       packages:
         # ======================================================================
